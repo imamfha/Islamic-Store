@@ -36,17 +36,6 @@ Islamic-Store/
 - HTML, CSS (Frontend)
 - Struktur folder modular (admin, user, assets)
 
-## Cara Menjalankan
-
-1. Clone repository:
-   ```bash
-   git clone https://github.com/dnrfaqh/Islamic-Store.git
-   ```
-2. Pastikan web server (misal: XAMPP, LAMPP, dsb) sudah berjalan.
-3. Letakkan folder Islamic-Store di direktori public web server (misal: `htdocs` di XAMPP).
-4. Buat database sesuai kebutuhan di folder `database/` (cek file dan sesuaikan dengan `koneksi.php`).
-5. Akses `http://localhost/Islamic-Store/index.php` melalui browser.
-
 ## Catatan
 
 - Semua konfigurasi database dapat diatur di file `koneksi.php`.
